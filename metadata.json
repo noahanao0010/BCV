@@ -1,0 +1,6 @@
+{
+  "name": "Blockchain Certificate Verification System",
+  "description": "A secure, transparent, and tamper-proof academic credential issuance and cryptographic validation platform using simulated Smart Contracts, IPFS file pinning, and Proof-of-Work blockchain ledgers.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
